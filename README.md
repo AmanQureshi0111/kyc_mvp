@@ -15,16 +15,27 @@ It supports:
 📂 Project Structure
 
 kyc_mvp/
+
 ├── backend/ # Node.js backend server
+
 │ ├── index.js
+
 │ ├── package.json
+
 │ └── ...
+
 │
+
 ├── mobile_app/ # Flutter app
+
 │ ├── lib/
+
 │ ├── pubspec.yaml
+
 │ └── ...
+
 │
+
 └── README.md
 
 🚀 Getting Started
