@@ -1,12 +1,19 @@
 🛡️ KYC MVP – Flutter + Backend
+
 This project is a KYC (Know Your Customer) MVP consisting of a Flutter mobile app and a Node.js/Express backend.
+
 It supports:
+
 📱 Document Upload
+
 🤳 Face Authentication
+
 📂 DigiLocker Integration
+
 💾 Local Storage using Sqflite
 
 📂 Project Structure
+
 kyc_mvp/
 ├── backend/ # Node.js backend server
 │ ├── index.js
